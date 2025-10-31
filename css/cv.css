@@ -1,0 +1,61 @@
+.presentation {
+    
+    display: flex;
+    justify-content: space-between;
+    background-color: cadetblue;
+}
+.image {
+    border-radius: 100%;
+}
+.profil {
+    display: flex;
+    align-items: center;
+}
+.contact {
+    text-align: right;
+}
+.contenu_cv {
+    display: flex;
+    justify-content: space-between;
+    background-color: aliceblue;
+   
+} 
+.infos_personnelle { 
+    margin-left: 80px;
+    margin-right: 80px;
+}           
+    
+.egalite {
+      margin-right: 60px;
+      margin-left: 60px;
+}  
+ 
+.savoir {
+    margin: 60px;
+}
+hr {
+    color: cadetblue;
+}
+h3 {
+     line-height: 8px;
+}
+@media (max-width:900px) {
+    .presentation {
+        flex-direction: column;
+        align-items: center;  
+    }
+    .contenu_cv,.egalite {
+        width: 100%;
+        flex-direction: column;
+        
+    }  
+}   
+
+   
+   
+    
+     
+     
+    
+
+
